@@ -6,7 +6,10 @@
 # Descrição casos de uso
 
 
-![image](https://github.com/user-attachments/assets/5ab48988-173e-497d-9ae5-e1512b2b44d7)
+![image](https://github.com/user-attachments/assets/402e5a4b-6d79-41a8-ae4f-34b02e7ff90e)
+![image](https://github.com/user-attachments/assets/f67123f9-9caf-4a31-804b-03af83b1d6f7)
+![image](https://github.com/user-attachments/assets/3d5d4a1e-a7fe-4a84-ba9c-aabdf03f5b36)
+
 ![image](https://github.com/user-attachments/assets/3838807c-c0d6-4da7-998c-ebd1305e7afa)
 ![image](https://github.com/user-attachments/assets/4222e941-1f7a-4feb-98d7-f79bd9e5a745)
 ![image](https://github.com/user-attachments/assets/54f25342-24c9-4d4f-b99a-da26fc326d55)
