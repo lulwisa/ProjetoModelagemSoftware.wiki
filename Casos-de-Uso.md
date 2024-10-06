@@ -1,4 +1,4 @@
-# EDITAR
+Diagrama de casos de uso
 
 ![UML drawio](https://github.com/user-attachments/assets/9392deaf-288b-4baf-a154-acda847da0de)
 
