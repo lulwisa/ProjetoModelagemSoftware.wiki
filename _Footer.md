@@ -1,3 +1,4 @@
 
-![image](https://github.com/user-attachments/assets/d6dea647-e609-4f32-b2fd-e0c7d391299d)
+![Modelagem - Diagrama de Classes](https://github.com/user-attachments/assets/2c02897d-550d-49bb-b546-c8edced6ca7d)
+
 
