@@ -16,20 +16,45 @@
 
 # UC 05 - Cancelar Ordem de Compra
 
+![image](https://github.com/user-attachments/assets/12e639ce-af22-4de9-83e3-ccccac588682)
+
 
 # UC 06 - Modificar OC
 
+![image](https://github.com/user-attachments/assets/2d0b0c45-ddee-4c75-ba0e-14a2c9ad9dba)
+
+
 # UC 07 - Consultar Status OC
+
+![image](https://github.com/user-attachments/assets/82b7804e-d589-4d61-b46a-019d5f81dd7b)
 
 # UC 08 - Consultar Histórico OC
 
+![image](https://github.com/user-attachments/assets/2b8e3de1-3929-47e0-ae72-546af6e63084)
+
+
 # UC 09 - Enviar OV
+
+![image](https://github.com/user-attachments/assets/45a6460d-57c7-45f6-bd5b-045c413d31fd)
+
 
 # UC 10 - Cancelar Ordem de Venda
 
+![image](https://github.com/user-attachments/assets/f1305a21-60c8-4af1-a3a7-cd7894bc8032)
+
+
 # UC 11 - Consultar Status OV
 
-# UC 13 - Modificar OV
+![image](https://github.com/user-attachments/assets/4e665652-a90e-45e8-8a30-6c1370045489)
+
+
+# UC 12 - Modificar OV
+
+![image](https://github.com/user-attachments/assets/ba531cba-3f8b-4ab3-911e-61f5af3ab64d)
+
+# UC 13 - Consultar Histórico OV
+
+![image](https://github.com/user-attachments/assets/dff88260-aeb4-4da7-9c19-fdeff2087c3f)
 
 # UC 14 - Visualizar Carteira de Ações
 
