@@ -1,74 +1,30 @@
 # EDITAR
 
-![Diagrama de caso de uso](https://github.com/AnaB06/Projeto_Software/assets/105684295/e3e990c2-507d-4528-835e-68d0fd55cb56)
+![UML drawio](https://github.com/user-attachments/assets/9392deaf-288b-4baf-a154-acda847da0de)
 
 
-# Tabela de Rastreabilidade 
+# Descrição casos de uso
 
-<table> 
 
-<tr>
-<td><b>Requisitos</b></td> <td><b>Casos de Uso</b></td>
-</tr>
+![image](https://github.com/user-attachments/assets/5ab48988-173e-497d-9ae5-e1512b2b44d7)
+![image](https://github.com/user-attachments/assets/3838807c-c0d6-4da7-998c-ebd1305e7afa)
+![image](https://github.com/user-attachments/assets/4222e941-1f7a-4feb-98d7-f79bd9e5a745)
+![image](https://github.com/user-attachments/assets/54f25342-24c9-4d4f-b99a-da26fc326d55)
+![image](https://github.com/user-attachments/assets/4ab376ac-5e50-4a62-8140-d71faca85ae7)
+![image](https://github.com/user-attachments/assets/a1021abc-6c93-458c-bd48-0b94c428d5ff)
+![image](https://github.com/user-attachments/assets/f8e5b1d6-a50a-4584-b4c6-16f3007e7dcf)
+![image](https://github.com/user-attachments/assets/ff32ea0a-7120-4e21-a67c-97e3bede5990)
+![image](https://github.com/user-attachments/assets/d5bf64aa-1dc3-4121-9219-98d1065e03ec)
+![image](https://github.com/user-attachments/assets/438cf077-95b4-44bf-969c-08159b2e9a8b)
+![image](https://github.com/user-attachments/assets/e4a9d3ae-13aa-48fe-a312-7c28a0816cea)
+![image](https://github.com/user-attachments/assets/d91d954f-3324-45ed-9a77-cfd72e267740)
+![image](https://github.com/user-attachments/assets/7a30a14d-8882-4a91-940a-22874b8e491f)
+![image](https://github.com/user-attachments/assets/f41082b1-df4c-454a-b07e-0294ca5e9eb6)
+![image](https://github.com/user-attachments/assets/7a26e4c7-51fd-46d3-8906-b924555620ce)
+![image](https://github.com/user-attachments/assets/748036fe-db27-4c84-8663-775d50b248eb)
+![image](https://github.com/user-attachments/assets/ebe75f30-40f5-46e1-b0b3-ff53297b892a)
+![image](https://github.com/user-attachments/assets/ff4cdfd5-d512-43d3-82b9-0b622dd4be40)
+![image](https://github.com/user-attachments/assets/2af5d494-08eb-4a3e-80dc-26d7bd3caad5)
 
-<tr>
-<td><b>RF01</b></td> <td>UC-01 Realizar Cadastro</td>
-</tr>
 
-<tr>
-<td><b>RF02</b></td> <td>UC-02 Realizar Login</td>
-</tr>
 
-<tr>
-<td><b>RF03 <br/> RF05 </b></td> <td>UC-03 Alterar Dados do Perfil</td>
-</tr>
-
-<tr>
-<td><b>RF04 <br/> RF22 <br/> RF18 <br/> RF20 </b></td> <td>UC-04 Solicitar Aluguel</td>
-</tr>
-
-<tr>
-<td><b> RF08 <br/> RF09</b></td> <td>UC-05 Navegar Pelo Menu</td>
-</tr>
-
-<tr>
-<td><b>RF13 </b></td> <td>UC-06 Agendar Retirada do Produto</td>
-</tr>
-
-<tr>
-<td><b>RF10 <br/> RF23 </b></td> <td>UC-07 Solicitar Alterações nos Pedidos de Aluguel</td>
-</tr>
-
-<tr>
-<td><b>RF11 <br/> RF12 <br/> RF13 </b></td> <td>UC-08 Confirmar Pedido</td>
-</tr>
-
-<tr>
-<td><b>RF14 <br/> RF15</b></td> <td>UC-09 Cancelar Pedido</td>
-</tr>
-
-<tr>
-<td><b>RF24 <br/> RF21 </b></td> <td>UC-10 Realizar Pagamento</td>
-</tr>
-
-<tr>
-<td><b>RF06 <br/> RF19 <br/> RF20 </b></td> <td>UC-11 Solicitar Doação</td>
-</tr>
-
-<tr>
-<td><b>RF07 <br/> RF16 </b></td> <td>UC-12 Escolher método de entrega do item</td>
-</tr>
-
-<tr>
-<td><b>RF17 </b></td> <td>UC-13 Registrar os pontos de fidelidade do cliente</td>
-</tr>
-
-<tr>
-<td><b>RF17 </b></td> <td>UC-14 Utilizar os pontos de fidelidade</td>
-</tr>
-
-<tr>
-<td><b>RF25 <br/> RF26 <br/> RF27 </b></td> <td>UC-15 Realizar avaliações</td>
-</tr>
-
-</table>
