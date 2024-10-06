@@ -21,7 +21,7 @@
 
 # UC 06 - Modificar OC
 
-![image](https://github.com/user-attachments/assets/2d0b0c45-ddee-4c75-ba0e-14a2c9ad9dba)
+![image](https://github.com/user-attachments/assets/c940c73a-dcff-4d8c-8668-c7ddf452b12b)
 
 
 # UC 07 - Consultar Status OC
