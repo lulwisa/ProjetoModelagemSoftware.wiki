@@ -58,11 +58,25 @@
 
 # UC 14 - Visualizar Carteira de Ações
 
+![image](https://github.com/user-attachments/assets/ad189e26-ecef-424b-99b4-90b0a18a70c8)
+
 # UC 15 - Agrupar Ações
+
+![image](https://github.com/user-attachments/assets/e26f044e-bf56-4b15-b048-4b91d4ec3c1f)
+
 
 # UC 16 - Visualizar Extrato de uma Ação
 
+![image](https://github.com/user-attachments/assets/69b1d08b-c921-4823-b9c3-ae4bcc3f3831)
+
+
 # UC 17 - Configurar Alerta
 
+![image](https://github.com/user-attachments/assets/c079c123-d706-4e4d-bdae-7f2e2f7a769e)
+
+
 # UC 18 - Abrir Guia do Iniciante
+
+![image](https://github.com/user-attachments/assets/5a181a33-d413-4e50-896a-56d48447ce18)
+
 
