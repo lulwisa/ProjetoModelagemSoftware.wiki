@@ -50,7 +50,7 @@
 
 # UC 12 - Modificar OV
 
-![image](https://github.com/user-attachments/assets/ba531cba-3f8b-4ab3-911e-61f5af3ab64d)
+![image](https://github.com/user-attachments/assets/a8ae9d00-2385-4e33-9a89-0070f91a8d69)
 
 # UC 13 - Consultar Histórico OV
 
