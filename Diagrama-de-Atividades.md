@@ -11,7 +11,7 @@
 
 # UC 03 - Alterar Cadastro
 
-![image](https://github.com/user-attachments/assets/df80a8e3-842a-4452-af73-66ec43041ff2)
+![image](https://github.com/user-attachments/assets/1a69ad2e-c402-423e-8405-c1c532c43b4a)
 
 
 
