@@ -1,6 +1,5 @@
 # UC 01 - Realizar Cadastro
-
-![image](https://github.com/user-attachments/assets/91a55bec-5bcf-451b-b01d-019b881f7796)
+![image](https://github.com/user-attachments/assets/1b248a43-b22c-4732-8668-4eca2c03855d)
 
 
 # UC 02 - Realizar Login
