@@ -66,7 +66,7 @@
 
 ![image](https://github.com/user-attachments/assets/a6b77560-351e-427d-9e95-75a9cf24243d)
 
-
+<!--
 # UC 13 - Consultar Histórico OV
 
 
@@ -91,7 +91,7 @@
 
 
 # UC 18 - Abrir Guia do Iniciante
-
+--!>
 
 
 
