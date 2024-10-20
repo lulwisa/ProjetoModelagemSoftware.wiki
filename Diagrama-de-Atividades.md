@@ -64,7 +64,7 @@
 
 # UC 12 - Modificar OV
 
-![image](https://github.com/user-attachments/assets/a6b77560-351e-427d-9e95-75a9cf24243d)
+![image](https://github.com/user-attachments/assets/8e4842a4-78d3-46f4-9a34-e2d6c50d5c03)
 
 <!--
 # UC 13 - Consultar Histórico OV
