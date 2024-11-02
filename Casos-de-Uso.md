@@ -1,6 +1,6 @@
 ## Diagrama de casos de uso
 
-![UML drawio (1)](https://github.com/user-attachments/assets/0be76a9c-d7cf-44af-a25b-03bb0220ae90)
+<img width="784" alt="image" src="https://github.com/user-attachments/assets/06ce4de1-77be-460d-92e5-50b7ad9435d5">
 
 
 ## Descrição casos de uso
