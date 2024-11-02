@@ -1,85 +1,142 @@
 # UC 01 - Realizar Cadastro
 
-![image](https://github.com/user-attachments/assets/bdc5b308-45d3-4871-a931-c3d97a260c46)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/a982d31a-37ff-4eae-a274-53c4b5565de9">
 
 # UC 02 - Realizar Login
 
-![image](https://github.com/user-attachments/assets/8bc4d25d-4f0c-45ce-8746-0084ea8275b6)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/58af4551-b971-4257-beaf-766b3440670e">
 
 
-# UC 03 - Alterar Cadastro
+# UC 03 - Recuperar Senha
 
-![image](https://github.com/user-attachments/assets/194ff614-58af-477c-a10b-3625989fbd77)
-
-
-# UC 04 - Enviar OC
-
-![image](https://github.com/user-attachments/assets/4bac0a01-cf24-4ded-8dc2-6e39760c89d5)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/3de6c937-0d07-430d-ae8c-7b0f154209c9">
 
 
-# UC 05 - Cancelar Ordem de Compra
+# UC 04 - Alterar Cadastro
 
-![image](https://github.com/user-attachments/assets/12e639ce-af22-4de9-83e3-ccccac588682)
-
-
-# UC 06 - Modificar OC
-
-![image](https://github.com/user-attachments/assets/c940c73a-dcff-4d8c-8668-c7ddf452b12b)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/fc516f75-8c4b-412b-8cd2-89e1cc9c361b">
 
 
-# UC 07 - Consultar Status OC
+# UC 05 - Visualizar  Sugestão de Negócio
 
-![image](https://github.com/user-attachments/assets/82b7804e-d589-4d61-b46a-019d5f81dd7b)
-
-# UC 08 - Consultar Histórico OC
-
-![image](https://github.com/user-attachments/assets/2b8e3de1-3929-47e0-ae72-546af6e63084)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/6e784545-8fcc-469e-96f5-905ba13c9d09">
 
 
-# UC 09 - Enviar OV
+# UC 06 - Realizar OC
 
-![image](https://github.com/user-attachments/assets/45a6460d-57c7-45f6-bd5b-045c413d31fd)
-
-
-# UC 10 - Cancelar Ordem de Venda
-
-![image](https://github.com/user-attachments/assets/f1305a21-60c8-4af1-a3a7-cd7894bc8032)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/79f6d840-41a3-4177-8006-9542419c4677">
 
 
-# UC 11 - Consultar Status OV
+# UC 07 - Modificar OC
 
-![image](https://github.com/user-attachments/assets/4e665652-a90e-45e8-8a30-6c1370045489)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/6eec48b2-45c3-4d02-b0c6-efcbc26317aa">
 
+# UC 08 - Cancelar OC
 
-# UC 12 - Modificar OV
-
-![image](https://github.com/user-attachments/assets/a8ae9d00-2385-4e33-9a89-0070f91a8d69)
-
-# UC 13 - Consultar Histórico OV
-
-![image](https://github.com/user-attachments/assets/dff88260-aeb4-4da7-9c19-fdeff2087c3f)
-
-# UC 14 - Visualizar Carteira de Ações
-
-![image](https://github.com/user-attachments/assets/ad189e26-ecef-424b-99b4-90b0a18a70c8)
-
-# UC 15 - Agrupar Ações
-
-![image](https://github.com/user-attachments/assets/e26f044e-bf56-4b15-b048-4b91d4ec3c1f)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/82fd87f5-c626-4fff-b11a-394c56c89c81">
 
 
-# UC 16 - Visualizar Extrato de uma Ação
+# UC 09 - Consultar Status OC
 
-![image](https://github.com/user-attachments/assets/69b1d08b-c921-4823-b9c3-ae4bcc3f3831)
-
-
-# UC 17 - Configurar Alerta
-
-![image](https://github.com/user-attachments/assets/c079c123-d706-4e4d-bdae-7f2e2f7a769e)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/405f5924-f132-4a22-bf8a-6fe904ff96b6">
 
 
-# UC 18 - Abrir Guia do Iniciante
+# UC 10 - Configurar Gatilho OC
 
-![image](https://github.com/user-attachments/assets/5a181a33-d413-4e50-896a-56d48447ce18)
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/7f1e2dfd-0983-4754-96ba-3038c779db17">
 
+
+# UC 11 - Realizar OV
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/60d38944-25fb-41ed-8efb-df502c444092">
+
+
+# UC 12 - Consultar Status OV
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/0f3f3493-445c-4330-9fda-265eea341cfd">
+
+# UC 13 - Modificar OV
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/18f9ab0e-20af-4c67-b681-e544f1adb479">
+
+# UC 14 - Cancelar OV
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/e477941e-c519-47b7-88b2-56792506e8dd">
+
+# UC 15 - Configurar Gatilho OV
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/d076d36a-3910-462d-8447-6c0ce15cf891">
+
+
+# UC 16 - Visualizar Carteira de Ações
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/d9820e0c-4393-4681-8764-f4c87165ff8d">
+
+
+# UC 17 - Agrupar Ações
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/e9050b4e-fae8-48e5-b424-1d73bcbb3d4b">
+
+
+# UC 18 - Visualizar OV da Ação
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/28428696-14a1-4887-80c9-46ad7802055f">
+
+# UC 19 - Visualizar OC da Ação
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/d8f1236f-e07a-4fad-a50b-c74e84abaee3">
+
+# UC 20 - Visualizar Cotação das Ações em Carteira
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/d853bed4-49b0-4dd3-bb39-95aa352ea99c">
+
+
+# UC 21 - Personalizar Visualização Cotação das Ações em Carteira
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/18c56ff1-43f9-4f07-abf2-2c81d4babc05">
+
+
+# UC 22 - Realizar Negócio Rápido OC
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/55202bd6-3b60-4638-8b35-70f2f2327e42">
+
+
+# UC 23 - Realizar Negócio Rápido OV
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/f98fa898-353b-4b1c-81db-68d847cf5bcd">
+
+
+# UC 24 - Visualizar Data/Hora do último Login
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/9db8f15d-772c-4dde-9024-2ee34b633b2f">
+
+
+# UC 25 - Acessar Guia do iniciante
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/31168200-79a4-4d09-bc57-936f91ec63f5">
+
+
+# UC 26 - Visualizar Gráfico Intraday
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/7cc55b1a-371b-49ef-b538-a6d8e745a604">
+
+
+# UC 27 - Consultar Histórico de ordens
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/0f4f74c2-355c-48f2-98fc-c6c3c2ce5cae">
+
+
+# UC 28 - Simular Negócio
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/49c214a8-a22b-4cef-ad2f-438b8c18dc5f">
+
+
+# UC 29 - Visualizar Extrato da Ação
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/20d76ff5-5a40-4293-b913-27fd436e842d">
+
+
+# UC 30 - Configurar Alerta de Cotação
+
+<img width="681" alt="image" src="https://github.com/user-attachments/assets/10ac223c-7614-4df8-8e7d-644bd6ce19ba">
 
