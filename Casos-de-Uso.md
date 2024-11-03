@@ -3,7 +3,7 @@
 
 <img width="784" alt="image" src="https://github.com/user-attachments/assets/06ce4de1-77be-460d-92e5-50b7ad9435d5">
 
-
+<!--
 ## Descrição casos de uso
 
 ***
@@ -46,6 +46,6 @@
 ![image](https://github.com/user-attachments/assets/2d7b6a28-07a0-42f1-a1aa-c67805214955)
 ***
 
-
+--!>
 
 
