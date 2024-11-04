@@ -31,7 +31,7 @@ Aqui está a tabela atualizada, agora incluindo uma quantidade de passos para ca
 | Fácil             | Implementação simples que requer apenas uma classe. Geralmente, não apresenta complexidade.      | 1      | 1-4 passos   |
 | Médio             | Implementação com dificuldade moderada, necessitando de duas classes. Envolve interações básicas. | 2      | 5-8 passos   |
 | Difícil           | Implementação complexa que envolve três classes. Pode incluir lógica mais elaborada e interações. | 3      | 9-12 passos  |
-| Crítico           | Implementação altamente complexa, exigindo quatro ou mais classes. Envolve múltiplas interações e lógica complexa. | 4      | 12 ou mais passos |
+| Crítico           | Implementação altamente complexa, exigindo quatro ou mais classes. Envolve múltiplas interações e lógica complexa. | 4      | 13 ou mais passos |
 
 ![image](https://github.com/user-attachments/assets/4fab86e2-7f66-43ab-9e76-d348ac910ec8)
 
