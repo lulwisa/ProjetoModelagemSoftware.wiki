@@ -3,19 +3,37 @@
 # Classificação Use Case
 
 ## Módulo Cadastro e Login
-| Use Case Category | Description                      | Weight |
+| Use Case          | Description                      | Weight |
 |-------------------|----------------------------------|--------|
-| Category 1        | Descrição do caso de uso 1      | 5      |
-| Category 2        | Descrição do caso de uso 2      | 3      |
-| Category 3        | Descrição do caso de uso 3      | 8      |
-| Category 4        | Descrição do caso de uso 4      | 2      |
-| Category 5        | Descrição do caso de uso 5      | 7      |
+| UC -       | Descrição do caso de uso 1      | 5      |
 
 ## Módulo Ordem de Compra
+| Use Case          | Description                      | Weight |
+|-------------------|----------------------------------|--------|
+| UC -       | Descrição do caso de uso 1      | 5      |
 ## Módulo Ordem de Venda
+| Use Case          | Description                      | Weight |
+|-------------------|----------------------------------|--------|
+| UC -       | Descrição do caso de uso 1      | 5      |
 ## Módulo Carteira
+| Use Case          | Description                      | Weight |
+|-------------------|----------------------------------|--------|
+| UC -       | Descrição do caso de uso 1      | 5      |
 ## Módulos  Auxiliares 
+| Use Case          | Description                      | Weight |
+|-------------------|----------------------------------|--------|
+| UC -       | Descrição do caso de uso 1      | 5      |
 ## Valores de Referencia
+Aqui está a tabela atualizada, agora incluindo uma quantidade de passos para cada nível de dificuldade:
+
+| Use Case Category | Description                                                                                      | Weight | Steps        |
+|-------------------|--------------------------------------------------------------------------------------------------|--------|--------------|
+| Fácil             | Implementação simples que requer apenas uma classe. Geralmente, não apresenta complexidade.      | 1      | 1-4 passos   |
+| Médio             | Implementação com dificuldade moderada, necessitando de duas classes. Envolve interações básicas. | 2      | 5-8 passos   |
+| Difícil           | Implementação complexa que envolve três classes. Pode incluir lógica mais elaborada e interações. | 3      | 9-12 passos  |
+| Crítico           | Implementação altamente complexa, exigindo quatro ou mais classes. Envolve múltiplas interações e lógica complexa. | 4      | 12 ou mais passos |
+
+![image](https://github.com/user-attachments/assets/4fab86e2-7f66-43ab-9e76-d348ac910ec8)
 
 # Classificação Atores
 ## Valores de Referencia
