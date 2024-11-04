@@ -33,8 +33,6 @@ Aqui está a tabela atualizada, agora incluindo uma quantidade de passos para ca
 | Difícil           | Implementação complexa que envolve três classes. Pode incluir lógica mais elaborada e interações. | 3      | 9-12 passos  |
 | Crítico           | Implementação altamente complexa, exigindo quatro ou mais classes. Envolve múltiplas interações e lógica complexa. | 4      | 13 ou mais passos |
 
-![image](https://github.com/user-attachments/assets/4fab86e2-7f66-43ab-9e76-d348ac910ec8)
-
 # Classificação Atores
 ## Valores de Referencia
 # Fatores Técnicos
