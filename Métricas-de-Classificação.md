@@ -24,7 +24,6 @@
 |-------------------|----------------------------------|--------|
 | UC -       | Descrição do caso de uso 1      | 5      |
 ## Valores de Referencia
-Aqui está a tabela atualizada, agora incluindo uma quantidade de passos para cada nível de dificuldade:
 
 | Use Case Category | Description                                                                                      | Weight | Steps        |
 |-------------------|--------------------------------------------------------------------------------------------------|--------|--------------|
