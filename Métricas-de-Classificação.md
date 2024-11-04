@@ -1,20 +1,35 @@
 
-
 # Classificação Use Case
 
 ## Módulo Cadastro e Login
-| Use Case          | Description                      | Weight |
-|-------------------|----------------------------------|--------|
-| UC -       | Descrição do caso de uso 1      | 5      |
+| Use Case                   | Description                                                                                             | Weight |
+|----------------------------|---------------------------------------------------------------------------------------------------------|--------|
+| UC - 01 Realizar Cadastro  | Permitir que um novo usuário crie uma conta no sistema fornecendo as informações necessária.            |   3    |
+| UC – 02 Realizar Login     | Permitir que um usuário acesse sua conta no sistema inserindo seus dados de login.                      |   2    |
+| UC – 03 Recuperar Senha    | Permitir que um usuário recupere a senha previamente cadastrada.                                        |   3    |
+| UC – 04 Alterar Cadastro   | Permitir que o usuário altere as informações relacionadas ao seu login, como nome, senha, endereço etc. |   2    |
+
 
 ## Módulo Ordem de Compra
-| Use Case          | Description                      | Weight |
-|-------------------|----------------------------------|--------|
-| UC -       | Descrição do caso de uso 1      | 5      |
+| Use Case                     | Description                                                                                             | Weight |
+|------------------------------|---------------------------------------------------------------------------------------------------------|--------|
+| UC – 06 Realizar OC          | Solicitação para realizar ordem de compra.                                                              |   4    |
+| UC – 13 Modificar OV         | Solicitação para modificar uma ordem de compra pendente.                                                |   4    |
+| UC – 14 Cancelar OV          | Solicitação para cancelar uma ordem de venda pendente.                                                  |   3    |
+| UC – 12 Consultar Status OV  | Consultar o andamento do processo de uma ou mais ordens de venda.                                       |   2    |
+| UC – 15 Configurar Gatilho OV| Configurar Gatilho para Ordem de OV.                                                                    |   1    |
+| UC – 18 Visualizar OV da Ação| Consultar as ordens de venda de uma ação.                                                               |   2    |
+  
+
 ## Módulo Ordem de Venda
-| Use Case          | Description                      | Weight |
-|-------------------|----------------------------------|--------|
-| UC -       | Descrição do caso de uso 1      | 5      |
+| Use Case                     | Description                                                                                             | Weight |
+|------------------------------|---------------------------------------------------------------------------------------------------------|--------|
+| UC – 11 Realizar OV          | Solicitação para realizar ordem de venda.                                                               |   4    |
+| UC – 07 Modificar OC         | Solicitação para modificar uma ordem de compra pendente.                                                |   4    |
+| UC – 08 Cancelar OC          | Solicitação para cancelar uma ordem de compra pendente.                                                 |   3    |
+| UC – 09 Consultar Status OC  | Consultar o andamento do processo de uma ou mais ordens de compra.                                      |   2    |
+| UC – 10 Configurar Gatilho OC| Configurar Gatilho para Ordem de OC.                                                                    |   1    |
+
 ## Módulo Carteira
 | Use Case          | Description                      | Weight |
 |-------------------|----------------------------------|--------|
