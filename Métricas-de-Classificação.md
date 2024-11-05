@@ -91,19 +91,20 @@
 | Fator Técnico | Descrição                                   | Peso | Complexidade Percebida | Fator Calculado (Peso * Complexidade Percebida) |
 |---------------|--------------------------------------------|------|------------------------|--------------------------------------------------|
 | T1            | Sistema Distribuído                        | 2    | 1                      | 2                                                |
-| T2            | Desempenho                                 | 1    | 3                      | 3                                                |
-| T3            | Eficiência do Usuário Final                | 1    | 3                      | 3                                                |
-| T4            | Processamento Interno Complexo             | 1    | 3                      | 3                                                |
-| T5            | Reusabilidade                              | 1    | 0                      | 0                                                |
-| T6            | Fácil de Instalar                          | 0.5  | 0                      | 0                                                |
-| T7            | Fácil de Usar                              | 0.5  | 5                      | 2.5                                              |
-| T8            | Portabilidade                              | 2    | 0                      | 0                                                |
-| T9            | Fácil de Modificar                         | 1    | 3                      | 3                                                |
-| T10           | Concorrência                               | 1    | 0                      | 0                                                |
-| T11           | Recursos Especiais de Segurança           | 1    | 0                      | 0                                                |
-| T12           | Acesso Direto para Terceiros              | 1    | 3                      | 3                                                |
-| T13           | Requer Treinamento Especial para Usuários | 1    | 0                      | 0                                                |
-| **Total Técnico** |                                         |      |                        | **19.5**                                         |
+| T2            | Desempenho                                 | 2    | 3                      | 6                                                |
+| T3            | Eficiência do Usuário Final                | 3    | 3                      | 9                                                |
+| T4            | Processamento Interno Complexo             | 1    | 1                      | 1                                                |
+| T5            | Reusabilidade                              | 3    | 2                      | 6                                                |
+| T6            | Fácil de Instalar                          | 3  | 1                      | 3                                                |
+| T7            | Fácil de Usar                              | 3  | 2                      | 6                                              |
+| T8            | Portabilidade                              | 3    | 3                      | 9                                                |
+| T9            | Fácil de Modificar                         | 2    | 1                      | 2                                                |
+| T10           | Concorrência                               | 1    | 1                      | 1                                                |
+| T11           | Recursos Especiais de Segurança           | 3    | 3                      | 9                                                |
+| T12           | Acesso Direto para Terceiros              | 3    | 2                      | 6                                                |
+| T13           | Requer Treinamento Especial para Usuários | 1    | 1                      | 1                                                |
+| **Total Técnico** |                                         |      |                        | **61**                                         |
+
 
 
 
