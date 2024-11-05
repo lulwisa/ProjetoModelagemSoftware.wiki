@@ -38,6 +38,8 @@
 | Use Case                              | Description                                                 | Weight |
 |---------------------------------------|-------------------------------------------------------------|--------|
 | UC – 16 Visualizar Carteira de Ações  | Solicitação para visualizar a carteira de ações do usuário. |    1   |
+| UC – 20 Visualizar Cotação das Ações em Carteira| Consultar as cotações de uma ação na carteira.    |    2   |
+| UC – 21 Personalizar Visualização Cotação das Ações em Carteira| Personalizar a consulta das cotações de uma ação na carteira. |    2   |
 
 
 ## Módulos  Auxiliares 
@@ -45,8 +47,6 @@
 |----------------------------------------|------------------------------------------------------------------------------------|--------|
 | UC – 05 Visualizar Sugestão de Negócio | Mostra sugestões de negócio para o usuário com base em seu perfil de investimento. |   2    |
 | UC – 17 Agrupar Ações                  | Solicitação para agrupar as ações do usuário.                                      |   1    |
-| UC – 20 Visualizar Cotação das Ações em Carteira| Consultar as cotações de uma ação na carteira.                            |   2    |
-| UC – 21 Personalizar Visualização Cotação das Ações em Carteira| Personalizar a consulta das cotações de uma ação na carteira. |   2    |
 | UC – 24 Visualizar Data/Hora do Último Login| Consultar a data e/ou horário do último login realizado.                      |   2    |
 | UC – 25 Acessar Guia do Iniciante      | Acessar e visualizar o Guia do Iniciante, que oferece uma introdução ao funcionamento do homebroker e aos conceitos básicos do mercado financeiro.                                                                                      |   1    |
 | UC – 26 Visualizar Gráfico Intraday    | Consulta o gráfico Intraday de uma ação.                                           |   2    |
