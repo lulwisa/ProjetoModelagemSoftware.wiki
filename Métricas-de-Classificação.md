@@ -70,6 +70,10 @@
 
 
 # Classificação Atores
+| Ator | Descrição | Peso |
+|---------|---------------------|--------|
+| Usuário | Principal ator da aplicação, interagindo com o aplicativo| 3 |
+| Banco | Processa requisições de ordem de compra e ordem venda, e realiza a aprovação do cadastro do usuário | 2 |
 ## Valores de Referencia
 | Categoria | Descrição                                                                                      | Peso |
 |-------------------|--------------------------------------------------------------------------------------------------|--------|
