@@ -77,9 +77,10 @@
 ## Valores de Referencia
 | Categoria | Descrição                                                                                      | Peso |
 |-------------------|--------------------------------------------------------------------------------------------------|--------|
-| Fácil             | O ator representa outro sistema com uma interface de programação já definida   | 1      | 
+| Simples             | O ator representa outro sistema com uma interface de programação já definida   | 1      | 
 | Médio             | O ator representa um outro sistema interagindo através de um protocolo | 2      | 
-| Difícil           | O ator é uma pessoa interagindo através de uma interface gráfica | 3      | 
+| Complexo           | O ator é uma pessoa interagindo através de uma interface gráfica | 3      | 
+
 
 
 
