@@ -1,5 +1,5 @@
-**Link para download da apresentação em PowerPoint:**
-https://docs.google.com/presentation/d/1xIvBBHc-H21_odB_ILPXoRcTianSPM-U/edit?usp=sharing&ouid=106248243171328092759&rtpof=true&sd=true
+**Link para download da apresentação em PDF:**
+https://drive.google.com/file/d/1nIv7fy_M4OsVG0Ai-AL-ijuqH3ITDh4E/view?usp=sharing
 
 
 # Classificação Use Case
