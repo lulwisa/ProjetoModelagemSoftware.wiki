@@ -53,7 +53,8 @@
 | UC – 27 Consultar Histórico de Ordens  | Consultar o histórico de ordens realizadas pelo usuário.                           |   2    |5|3|30|
 | UC – 28 Simular Negócio                | Simular a realização de uma ordem de compra e/ou ordem de venda.                   |   2    |7|3|42|
 | UC – 29 Visualizar Extrato da Ação     | Consultar o extrato detalhado de uma ação específica na carteira do usuário.       |   2    |4|3|24|
-| UC – 30 Configurar Alerta de Cotação   | Configurar alertas que notificam o usuário quando a cotação de uma ação atinge um valor específico ou varia em uma porcentagem definida.                                                                                                     |   2    |3|3|18|
+| UC – 30 Configurar Alerta de Cotação   | Configurar alertas que notificam o usuário quando a cotação de uma ação atinge um valor específico ou varia em uma porcentagem definida.             
+|**Horas Totais de Todos os 30 Casos de Uso**|                                                                               |      |||**1.197**|
 
 
 ## Valores de Referencia
