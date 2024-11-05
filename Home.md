@@ -1,6 +1,8 @@
 ***
-
-[DESCRIÇÃO DO PROJETO]
+## Home Broker
+Modelar um novo sistema de Home Broker de 
+uma pequena corretora localizada na região Centro-Oeste do Brasil, chamada Soy 
+Stocks (S2). 
 
 Membros do grupo:
 
