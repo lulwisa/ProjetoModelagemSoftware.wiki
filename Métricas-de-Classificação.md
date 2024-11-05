@@ -4,56 +4,56 @@
 ## Módulo Cadastro e Login
 | Caso de Uso                   | Descrição                                                                                            | Peso  |Complexidade|Peso Atores|Horas Estimadas|
 |----------------------------|---------------------------------------------------------------------------------------------------------|--------|-------------|----------|----------|
-| UC - 01 Realizar Cadastro  | Permitir que um novo usuário crie uma conta no sistema fornecendo as informações necessária.            |   3    |3|||
-| UC – 02 Realizar Login     | Permitir que um usuário acesse sua conta no sistema inserindo seus dados de login.                      |   2    |3|||
-| UC – 03 Recuperar Senha    | Permitir que um usuário recupere a senha previamente cadastrada.                                        |   3    |5|||
-| UC – 04 Alterar Cadastro   | Permitir que o usuário altere as informações relacionadas ao seu login, como nome, senha, endereço etc. |   2    |6|||
+| UC - 01 Realizar Cadastro  | Permitir que um novo usuário crie uma conta no sistema fornecendo as informações necessária.            |   3    |3|6||
+| UC – 02 Realizar Login     | Permitir que um usuário acesse sua conta no sistema inserindo seus dados de login.                      |   2    |3|3||
+| UC – 03 Recuperar Senha    | Permitir que um usuário recupere a senha previamente cadastrada.                                        |   3    |5|3||
+| UC – 04 Alterar Cadastro   | Permitir que o usuário altere as informações relacionadas ao seu login, como nome, senha, endereço etc. |   2    |6|3||
 
 
 ## Módulo Ordem de Venda
 | Caso de Uso                   | Descrição                                                                                            | Peso  |Complexidade|Peso Atores|Horas Estimadas|
 |----------------------------|---------------------------------------------------------------------------------------------------------|--------|-------------|----------|----------|
-| UC – 11 Realizar OV          | Solicitação para realizar ordem de venda.                                                               |   4    |8|||
-| UC – 13 Modificar OV         | Solicitação para modificar uma ordem de venda pendente.                                                 |   4    |8|||
-| UC – 14 Cancelar OV          | Solicitação para cancelar uma ordem de venda pendente.                                                  |   3    |8|||
-| UC – 12 Consultar Status OV  | Consultar o andamento do processo de uma ou mais ordens de venda.                                       |   2    |5|||
-| UC – 15 Configurar Gatilho OV| Configurar Gatilho para Ordem de OV.                                                                    |   1    |8|||
-| UC – 18 Visualizar OV da Ação| Consultar as ordens de venda de uma ação.                                                               |   2    |5|||
-| UC – 23 Realizar Negócio Rápido OV | Processo acelerado de realizar uma ordem de venda.                                                |   2    |7|||  
+| UC – 11 Realizar OV          | Solicitação para realizar ordem de venda.                                                               |   4    |8|3||
+| UC – 13 Modificar OV         | Solicitação para modificar uma ordem de venda pendente.                                                 |   4    |8|3||
+| UC – 14 Cancelar OV          | Solicitação para cancelar uma ordem de venda pendente.                                                  |   3    |8|3||
+| UC – 12 Consultar Status OV  | Consultar o andamento do processo de uma ou mais ordens de venda.                                       |   2    |5|3||
+| UC – 15 Configurar Gatilho OV| Configurar Gatilho para Ordem de OV.                                                                    |   1    |8|3||
+| UC – 18 Visualizar OV da Ação| Consultar as ordens de venda de uma ação.                                                               |   2    |5|3||
+| UC – 23 Realizar Negócio Rápido OV | Processo acelerado de realizar uma ordem de venda.                                                |   2    |7|3||  
 
 ## Módulo Ordem de Compra
 | Caso de Uso                   | Descrição                                                                                            | Peso  |Complexidade|Peso Atores|Horas Estimadas|
 |----------------------------|---------------------------------------------------------------------------------------------------------|--------|-------------|----------|----------|
-| UC – 06 Realizar OC          | Solicitação para realizar ordem de compra.                                                              |   4    ||||
-| UC – 07 Modificar OC         | Solicitação para modificar uma ordem de compra pendente.                                                |   4    ||||
-| UC – 08 Cancelar OC          | Solicitação para cancelar uma ordem de compra pendente.                                                 |   3    ||||
-| UC – 09 Consultar Status OC  | Consultar o andamento do processo de uma ou mais ordens de compra.                                      |   2    ||||
-| UC – 10 Configurar Gatilho OC| Configurar Gatilho para Ordem de OC.                                                                    |   1    ||||
-| UC – 19 Visualizar OC da Ação| Consultar as ordens de compra de uma ação.                                                              |   2    ||||
-| UC – 22 Realizar Negócio Rápido OC| Processo acelerado de realizar uma ordem de compra.                                                |   2    ||||
+| UC – 06 Realizar OC          | Solicitação para realizar ordem de compra.                                                              |   4    |8|3||
+| UC – 07 Modificar OC         | Solicitação para modificar uma ordem de compra pendente.                                                |   4    |8|3||
+| UC – 08 Cancelar OC          | Solicitação para cancelar uma ordem de compra pendente.                                                 |   3    |8|3||
+| UC – 09 Consultar Status OC  | Consultar o andamento do processo de uma ou mais ordens de compra.                                      |   2    |5|3||
+| UC – 10 Configurar Gatilho OC| Configurar Gatilho para Ordem de OC.                                                                    |   1    |8|3||
+| UC – 19 Visualizar OC da Ação| Consultar as ordens de compra de uma ação.                                                              |   2    |5|3||
+| UC – 22 Realizar Negócio Rápido OC| Processo acelerado de realizar uma ordem de compra.                                                |   2    |7|3||
 
 
 
 ## Módulo Carteira
 | Caso de Uso                   | Descrição                                                                                            | Peso  |Complexidade|Peso Atores|Horas Estimadas|
 |----------------------------|---------------------------------------------------------------------------------------------------------|--------|-------------|----------|----------|
-| UC – 16 Visualizar Carteira de Ações  | Solicitação para visualizar a carteira de ações do usuário. |    1   |
-| UC – 20 Visualizar Cotação das Ações em Carteira| Consultar as cotações de uma ação na carteira.    |    2   |
-| UC – 21 Personalizar Visualização Cotação das Ações em Carteira| Personalizar a consulta das cotações de uma ação na carteira. |    2   |
+| UC – 16 Visualizar Carteira de Ações  | Solicitação para visualizar a carteira de ações do usuário. |    1   |4|3||
+| UC – 20 Visualizar Cotação das Ações em Carteira| Consultar as cotações de uma ação na carteira.    |    2   |6|3||
+| UC – 21 Personalizar Visualização Cotação das Ações em Carteira| Personalizar a consulta das cotações de uma ação na carteira. |    2   |3|3||
 
 
 ## Módulos  Auxiliares 
 | Caso de Uso                   | Descrição                                                                                            | Peso  |Complexidade|Peso Atores|Horas Estimadas|
 |----------------------------|---------------------------------------------------------------------------------------------------------|--------|-------------|----------|----------|
-| UC – 05 Visualizar Sugestão de Negócio | Mostra sugestões de negócio para o usuário com base em seu perfil de investimento. |   2    ||||
-| UC – 17 Agrupar Ações                  | Solicitação para agrupar as ações do usuário.                                      |   1    ||||
-| UC – 24 Visualizar Data/Hora do Último Login| Consultar a data e/ou horário do último login realizado.                      |   2    ||||
-| UC – 25 Acessar Guia do Iniciante      | Acessar e visualizar o Guia do Iniciante, que oferece uma introdução ao funcionamento do homebroker e aos conceitos básicos do mercado financeiro.                                                                                      |   1    ||||
-| UC – 26 Visualizar Gráfico Intraday    | Consulta o gráfico Intraday de uma ação.                                           |   2    ||||
-| UC – 27 Consultar Histórico de Ordens  | Consultar o histórico de ordens realizadas pelo usuário.                           |   2    ||||
-| UC – 28 Simular Negócio                | Simular a realização de uma ordem de compra e/ou ordem de venda.                   |   2    ||||
-| UC – 29 Visualizar Extrato da Ação     | Consultar o extrato detalhado de uma ação específica na carteira do usuário.       |   2    ||||
-| UC – 30 Configurar Alerta de Cotação   | Configurar alertas que notificam o usuário quando a cotação de uma ação atinge um valor específico ou varia em uma porcentagem definida.                                                                                                     |   2    ||||
+| UC – 05 Visualizar Sugestão de Negócio | Mostra sugestões de negócio para o usuário com base em seu perfil de investimento. |   2    |7|3||
+| UC – 17 Agrupar Ações                  | Solicitação para agrupar as ações do usuário.                                      |   1    |2|3||
+| UC – 24 Visualizar Data/Hora do Último Login| Consultar a data e/ou horário do último login realizado.                      |   2    |2|3||
+| UC – 25 Acessar Guia do Iniciante      | Acessar e visualizar o Guia do Iniciante, que oferece uma introdução ao funcionamento do homebroker e aos conceitos básicos do mercado financeiro.                                                                                      |   1    |2|3||
+| UC – 26 Visualizar Gráfico Intraday    | Consulta o gráfico Intraday de uma ação.                                           |   2    |6|3||
+| UC – 27 Consultar Histórico de Ordens  | Consultar o histórico de ordens realizadas pelo usuário.                           |   2    |5|3||
+| UC – 28 Simular Negócio                | Simular a realização de uma ordem de compra e/ou ordem de venda.                   |   2    |7|3||
+| UC – 29 Visualizar Extrato da Ação     | Consultar o extrato detalhado de uma ação específica na carteira do usuário.       |   2    |4|3||
+| UC – 30 Configurar Alerta de Cotação   | Configurar alertas que notificam o usuário quando a cotação de uma ação atinge um valor específico ou varia em uma porcentagem definida.                                                                                                     |   2    |3|3||
 
 
 ## Valores de Referencia
